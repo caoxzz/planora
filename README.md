@@ -19,7 +19,7 @@ An agile event management tool built to simplify planning, organization, and tra
 
 1. Clone this repository:
 ```bash
-   git clone [https://github.com/caoxzz/planora.git](https://github.com/caoxzz/planora.git)
+   git clone https://github.com/caoxzz/planora.git
 2. Configure your MySQL database settings.
 3. Run the main application entry point:
   python main.py
